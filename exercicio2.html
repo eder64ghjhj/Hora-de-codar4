@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Estudantes</title>
+</head>
+<body>
+    <script>
+      let estudantes = [];
+let name;
+
+while(true){
+    name = prompt('Digite o nome do estudante')
+
+    if(name === 'PARE' || name === null){
+        break;
+    }
+    
+    alert('Lista de compras finalizada');
+    estudantes.push(name);
+}
+console.log(estudantes);
+    </script>
+</body>
+</html>
